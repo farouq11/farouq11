@@ -1,10 +1,4 @@
 - 👋 Hi, I’m @farouq11
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-
-<!---
-farouq11/farouq11 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🪵 I make handmade wooden serving products: [چوب کاوه | Wood Kave](https://wood-kave.go.altare.global/) ([English](https://wood-kave.go.altare.global/en/))
+- 📈 Building [Kamangar Chart](https://github.com/farouq11/kamangar-chart), an internal trading chart
+- 📫 Telegram: [@Farouq722](https://t.me/Farouq722)
